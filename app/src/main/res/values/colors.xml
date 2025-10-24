@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#1E88E5</color>
+
+    <!-- Colores de Equipos -->
+    <color name="colo_colo_color">#000000</color>
+    <color name="u_de_chile_color">#0033A0</color>
+    <color name="u_catolica_color">#1E88E5</color>
+    <color name="cobreloa_color">#FF6600</color>
+    <color name="ohiggins_color">#009FE3</color>
+    <color name="union_espanola_color">#FF0000</color>
+</resources>
